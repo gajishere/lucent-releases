@@ -89,13 +89,13 @@ For every provider you can pick a **build speed** (`Ultrafast`, `Fast`, `Adaptiv
 
 ## Get started
 
-1. **Download and install.** Open the [latest release](https://github.com/gajishere/lucent-releases/releases/latest) and download **`Lucent_2.0.0_x64-setup.exe`** under **Assets**. Run the setup wizard.
+1. **Download and install.** Open the [latest release](https://github.com/gajishere/lucent-releases/releases/latest) and download **`Lucent_2.0.2_x64-setup.exe`** under **Assets**. Run the setup wizard.
 2. **Connect your AI account.** Launch Lucent from the Start menu or desktop shortcut, open **Settings → AI account**, and connect **ChatGPT**, **Claude**, or **Google Antigravity**.
 3. **Bring your papers.** Create a course, upload your past papers (PDFs or photos) and optional notes/syllabus, click **Analyse papers**, review the question inventory, and click **Build my study guide**.
 
 > **Before you install:** Lucent supports Windows 10 and Windows 11 (64-bit). The installer is not yet Authenticode code-signed, so Windows SmartScreen may show an unknown-publisher prompt. Always download directly from this repository's Releases page (and verify against the `.sha256` checksum if desired).
 
-> **Upgrading from Lucent 1.0 or earlier?** Right-click Lucent in the Windows system tray and choose **Exit / Quit Lucent**, then run **`Lucent_2.0.0_x64-setup.exe`** once. Your existing courses, guides, notes, flashcards, and schedules in `%LOCALAPPDATA%\Lucent` stay intact automatically — and all future `2.x` updates install seamlessly in-app.
+> **Upgrading from Lucent 1.0 or earlier?** Right-click Lucent in the Windows system tray and choose **Exit / Quit Lucent**, then run **`Lucent_2.0.2_x64-setup.exe`** once. Your existing courses, guides, notes, flashcards, and schedules in `%LOCALAPPDATA%\Lucent` stay intact automatically — and all future `2.x` updates install seamlessly in-app.
 
 ---
 
