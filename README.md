@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>A personal study guide built around your actual exams.</strong><br>
-  Turn past papers into connected explanations, worked solutions, and a place to ask questions.
+  <strong>A native desktop study workspace built around your actual exams.</strong><br>
+  Turn past papers into connected study guides, spaced-repetition flashcards, timed mock exams, and passage-anchored AI tutoring.
 </p>
 
 <p align="center">
@@ -12,12 +12,14 @@
 </p>
 
 <p align="center">
-  Windows 10 / 11 · 64-bit · No GitHub account needed<br>
-  <sub>Runs on your computer. Opens in your browser.</sub>
+  <strong>Lucent 2.0</strong> · Windows 10 / 11 (64-bit) · ~9.6 MB installer · No GitHub account needed<br>
+  <sub>Native Rust + Tauri 2 desktop app. Local-first. Opens directly in its own window — zero Node.js required.</sub>
 </p>
 
 <p align="center">
-  <a href="#study-from-your-own-papers">Explore Lucent</a> &nbsp; · &nbsp;
+  <a href="#inside-lucent-20">Tour</a> &nbsp; · &nbsp;
+  <a href="#whats-new-in-20">What's new in 2.0</a> &nbsp; · &nbsp;
+  <a href="#choose-your-ai-provider">AI providers</a> &nbsp; · &nbsp;
   <a href="#get-started">Get started</a> &nbsp; · &nbsp;
   <a href="#keep-lucent-up-to-date">Updates</a> &nbsp; · &nbsp;
   <a href="https://github.com/gajishere/lucent-releases/releases">Release notes</a>
@@ -25,78 +27,130 @@
 
 ---
 
-## Study from your own papers
+## Inside Lucent 2.0
 
-Bring your past exam papers, then add lecture notes, a syllabus, or an answer key for context. Lucent helps turn that material into a study guide you can keep building on.
+<p align="center">
+  <img src="assets/shot-home-light.png" alt="Lucent 2.0 Home dashboard in Liquid Glass light theme showing the next study session, exam countdown, daily progress ring, floating glass dock, and native window controls." width="100%">
+  <sub><strong>Home &amp; Almanac</strong> — Your next study block, exam countdown, and daily progress inside Lucent's Liquid Glass workspace.</sub>
+</p>
 
-| Follow the material | Make it yours |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/shot-reader-light.png" alt="Lucent 2.0 Study Guide Reader showing key terms with LaTeX math, exam topic breakdown, contents sidebar, and passage-anchored Q&A." width="100%"><br>
+      <strong>Connected Study Guides</strong><br>
+      Read from key terms and exam weightings through guided chapters, formula sheets, and worked solutions. Highlight any sentence or equation to ask a question that stays anchored to that exact passage.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/shot-flashcards-dark.png" alt="Lucent 2.0 Almanac Flashcard Review in Midnight Aurora dark mode showing a math flashcard and Again, Hard, Good, Easy spaced-repetition rating bar." width="100%"><br>
+      <strong>Almanac Flashcards · Midnight Aurora</strong><br>
+      Key terms, formulas, and core concepts from every finished study guide sync automatically into your FSRS spaced-repetition deck with distraction-free focus review.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/shot-proctor-dark.png" alt="Lucent 2.0 Proctor mock exam results in Midnight Aurora dark mode showing total marks, strict mode status, per-question scores, and detailed feedback." width="100%"><br>
+      <strong>Proctor Timed Mock Exams</strong><br>
+      Generate exam-shaped mocks from your real past papers. Sit them on screen or on paper, upload handwritten pages from your phone, and get step-by-step feedback linked back to the teaching.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/shot-settings-light.png" alt="Lucent 2.0 Settings showing ChatGPT, Claude, and Google Antigravity connections alongside Gemini 4 model selection and connection testing." width="100%"><br>
+      <strong>Three AI Providers, Full Control</strong><br>
+      Connect ChatGPT, Claude Code, or Google Antigravity. Pick live models, build speeds (<code>Ultrafast</code> to <code>Accurate</code>), stage-by-stage Model Profiles, and Teaching Profiles.
+    </td>
+  </tr>
+</table>
+
+---
+
+## What's new in 2.0
+
+| Workspace & Performance | Study Loop |
 | :--- | :--- |
-| **One connected guide.** Read from foundations to worked solutions in a continuous document, with chapter jumps when you need them. | **Ask where you're stuck.** Ask about a sentence, equation, or step. Your conversation stays attached to that passage. |
-| **Stay connected to the source.** Review the question inventory and follow questions back to their original papers. | **Keep useful explanations.** Add an AI answer to your guide as an editable clarification without losing the conversation. |
-| **Study in your own rhythm.** Reopen saved guides offline, track your place, or export a printable copy. | **Choose your setup.** Connect ChatGPT or Claude, pick which AI models each build step uses, choose a teaching profile, and switch between light and dark themes. |
+| **Pure-Rust engine inside Tauri 2.** Rewritten from the ground up with an embedded Rust backend (`lucent-core`) and bundled SQLite — cutting the installer to **~9.6 MB** with zero Node.js runtime, instant reopen from the system tray, and frameless window controls. | **Study Guides from your real papers.** Upload past exams, lecture notes, syllabi, or answer keys (PDFs or photos). Review the extracted question inventory before building, then read offline or export a clean print/PDF copy. |
+| **Liquid Glass &amp; Midnight Aurora.** Translucent glass surfaces across Home, Reader, Almanac, Proctor, and Settings with silky 60+ fps scrolling, smooth light/dark transitions, and a compact glass dock. | **Almanac daily study plans.** Set your exam dates and available hours; Lucent builds a day-by-day plan across courses, replans honestly when a day slips, syncs flashcards from guides, and exports to your calendar (`.ics`). |
+| **English &amp; Bahasa Indonesia.** Switch the interface language anytime, and choose the teaching language independently for each study guide. | **Proctor &amp; Annex phone access.** Sit realistic timed mocks in Strict or Practice mode, and pair your phone privately over your own Tailscale tailnet (Annex) to review or photograph handwritten answers. |
 
-The interface supports **English and Bahasa Indonesia**. You can choose the teaching language for each guide.
+---
+
+## Choose your AI provider
+
+Lucent works with the AI subscription you already have — never locking you into a single provider or creating a separate quota:
+
+| Provider | How it connects | Capabilities |
+| :--- | :--- | :--- |
+| **ChatGPT** | Official browser OAuth sign-in | Text, images &amp; PDFs · Live model list · Reasoning effort |
+| **Claude** | Paid Claude subscription via Claude Code CLI | Text, images &amp; PDFs · Opus / Sonnet / Haiku · Reasoning effort |
+| **Google Antigravity** | Google Antigravity plan via `agy` CLI | Text, images &amp; PDFs (via ACP) · Live Gemini 4 models · Effort levels |
+
+For every provider you can pick a **build speed** (`Ultrafast`, `Fast`, `Adaptive`, or `Accurate`) or create reusable **Model Profiles** to assign specific models to extraction, mapping, chapter writing, and worked solutions, plus **Teaching Profiles** to shape tone and depth.
+
+---
 
 ## Get started
 
-1. **Download and install.** Open the [latest release](https://github.com/gajishere/lucent-releases/releases/latest), expand **Assets** if needed, and download the file named `Lucent-Setup-<version>.exe`. Run the setup wizard.
-2. **Connect your AI account.** Open Lucent from the desktop or Start menu shortcut, then choose **Connect ChatGPT** or **Connect Claude** in Settings.
-3. **Bring your papers.** Create a course, upload PDFs or photos, and choose **Analyse papers**. Review the question inventory, then select **Build my study guide**.
+1. **Download and install.** Open the [latest release](https://github.com/gajishere/lucent-releases/releases/latest) and download **`Lucent_2.0.0_x64-setup.exe`** under **Assets**. Run the setup wizard.
+2. **Connect your AI account.** Launch Lucent from the Start menu or desktop shortcut, open **Settings → AI account**, and connect **ChatGPT**, **Claude**, or **Google Antigravity**.
+3. **Bring your papers.** Create a course, upload your past papers (PDFs or photos) and optional notes/syllabus, click **Analyse papers**, review the question inventory, and click **Build my study guide**.
 
-No terminal commands, Node.js installation, or separate Claude Code setup are needed. For Claude, Lucent prepares the official local runtime when needed; the first connection adds a download of about **244 MB**.
+> **Before you install:** Lucent supports Windows 10 and Windows 11 (64-bit). The installer is not yet Authenticode code-signed, so Windows SmartScreen may show an unknown-publisher prompt. Always download directly from this repository's Releases page (and verify against the `.sha256` checksum if desired).
 
-> **Before you install:** Lucent currently supports Windows 10/11 x64. The installer is not yet Windows code-signed, so Windows may display an unknown-publisher or SmartScreen warning. Download it from this repository's Releases page.
+> **Upgrading from Lucent 1.0 or earlier?** Right-click Lucent in the Windows system tray and choose **Exit / Quit Lucent**, then run **`Lucent_2.0.0_x64-setup.exe`** once. Your existing courses, guides, notes, flashcards, and schedules in `%LOCALAPPDATA%\Lucent` stay intact automatically — and all future `2.x` updates install seamlessly in-app.
+
+---
 
 ## Keep Lucent up to date
 
-From **version 0.2.0**, open **Settings → App updates**:
+Open **Settings → App updates**:
 
 **Check for updates → Download update → Update and restart**
 
-Lucent verifies the download and waits until active work has finished before installing. Your saved courses and study materials stay in their existing folder.
+Lucent verifies every update against its pinned **minisign** cryptographic signature, waits until any active study-guide builds finish, writes an automatic pre-update SQLite backup (`before-update.db`), and restarts cleanly into the new version.
 
-**Coming from an older version?** Exit Lucent from its tray icon, then run the latest setup once. After that, future releases can be installed inside Lucent.
+---
 
 ## Your workspace stays with you
 
-Your papers, guides, and notes are saved on your computer. Saved guides remain readable without an internet connection.
+Your papers, study guides, annotations, flashcards, mock exams, and schedules live locally on your computer in `%LOCALAPPDATA%\Lucent`. Saved guides, flashcards, and past mock results remain readable offline.
 
-AI features need internet access and a connected account. Material needed for an AI request is sent to the provider you choose. Requests use that account's available allowance and usage settings; connecting Lucent does not create a separate or unlimited AI quota.
+AI features require an internet connection and a connected account. Only the material needed for a request is sent to the provider you choose, using your own plan's allowance.
 
-## A few useful answers
+---
+
+## Frequently asked questions
 
 <details>
 <summary><strong>Which release file should I download?</strong></summary>
 
-Choose the `.exe` installer under **Assets**. The `.sha256` file is a checksum, and `latest.json` is used by Lucent's updater. GitHub's **Source code** archives are not the Windows app.
+Download **`Lucent_<version>_x64-setup.exe`** under **Assets**. The `.sig` and `latest.json` files are used by Lucent's signed in-app updater, and `.sha256` is the SHA-256 checksum for verification. GitHub's **Source code** archives are not the Windows installer.
 
 </details>
 
 <details>
-<summary><strong>Where does Lucent save my work?</strong></summary>
+<summary><strong>Where does Lucent save my study data?</strong></summary>
 
-By default, in `%LOCALAPPDATA%\Lucent` on Windows. If you use a custom data folder, it stays there. Updates preserve your data. You can create a backup from **Settings → Back up now**.
-
-</details>
-
-<details>
-<summary><strong>Does closing the browser quit Lucent?</strong></summary>
-
-Lucent stays in the Windows system tray. Use the tray icon to reopen it, or right-click the icon and choose **Exit Lucent** to stop the app.
+In `%LOCALAPPDATA%\Lucent` by default (never inside the program install folder). App updates preserve your data automatically, and you can take a one-click snapshot anytime from **Settings → Backup → Back up now**.
 
 </details>
 
 <details>
-<summary><strong>Can I use it without an AI connection?</strong></summary>
+<summary><strong>What happens when I close the Lucent window?</strong></summary>
 
-You can read saved guides offline. Analysing new papers, building guides, and asking AI questions require internet access and a connected ChatGPT or Claude account.
+Closing the window keeps Lucent warm in the Windows system tray so reopening is instant (and Phone Access / Annex stays reachable when enabled). Click the tray icon to reopen, or right-click it and choose **Quit Lucent** to exit completely.
 
 </details>
 
 <details>
-<summary><strong>What if an explanation looks wrong?</strong></summary>
+<summary><strong>Can I use Lucent offline or without an AI account?</strong></summary>
 
-AI can misread a symbol or make a reasoning mistake. Review the paper analysis before building, and compare important steps with your course material or answer key. Lucent keeps the source questions close so you can check them.
+Yes — saved study guides, notes, flashcards, and completed mock results work offline. Analysing new papers, building guides, asking tutor questions, and marking new mocks require an internet connection and a connected ChatGPT, Claude, or Google Antigravity account.
+
+</details>
+
+<details>
+<summary><strong>What if an AI explanation or mark looks wrong?</strong></summary>
+
+AI can occasionally misread a symbol or drop a step. Review the extracted question inventory before building, cross-check important derivations against your answer key or original paper, and use **This mark looks wrong** in Proctor to flag any disputed step.
 
 </details>
 
@@ -104,8 +158,10 @@ AI can misread a symbol or make a reasoning mistake. Review the paper analysis b
 
 <p align="center">
   <strong>Start with the papers you have. Build the understanding you need.</strong><br><br>
-  <a href="https://github.com/gajishere/lucent-releases/releases/latest">Download the latest release</a>
+  <a href="https://github.com/gajishere/lucent-releases/releases/latest">Download Lucent 2.0</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/gajishere/lucent-releases/releases">All releases</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/gajishere/lucent-releases/issues">Report a problem</a><br>
-  <sub>This repository is Lucent's public home for Windows downloads and release notes.</sub>
+  <sub>Public Windows releases, documentation, and issue tracker for Lucent.</sub>
 </p>
